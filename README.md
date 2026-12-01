@@ -94,6 +94,14 @@ Checks cover the enemy-free, untimed tutorial and its completion sequence, Arcti
 
 Puzzle checks cover pause/cancel, invalid pours, rope crossings, undo, complete solutions, save/reload persistence, navigable unlocked routes, coastal clearance, and browser interaction using drag and tap controls.
 
+### Local preview
+
+```sh
+python3 -m http.server 8000
+```
+
+From the repository root, run the command above, then open http://localhost:8000 in your browser. Python 3 is required for this optional preview command.
+
 ## Strategic chapter (levels 10–20)
 
 Level 10 replaces the former final boss and starts a persistent empire. Havana is your first holding and the treasury starts with 60 coins. Capture a city by sinking its defenders and anchoring within its 70-unit occupation ring for six seconds. Conquest awards 20 coins. Ownership, markets, forts, treasury, and battle victories are saved in the existing browser save. They survive retries and replaying earlier missions; rivals can still capture your regions. Old completed ten-level saves unlock level 11 automatically and can replay the new level 10.
