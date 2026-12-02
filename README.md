@@ -90,6 +90,19 @@ Serve the directory with a static HTTP server. Run the dependency-free mechanics
 node tests/gameplay.cjs
 ```
 
+### Local preview
+
+To preview the game locally in your browser:
+
+1. From the repository root, start a local server (Python 3):
+
+    ```sh
+    python3 -m http.server 8000
+    ```
+
+2. Open [http://localhost:8000](http://localhost:8000) in your browser.
+3. To stop the server, press `Ctrl+C` in the terminal.
+
 Checks cover the enemy-free, untimed tutorial and its completion sequence, Arctic treasure placement, hull clearance along northern channels, polar/date-line crossings, cannonball hits across poles, territory across poles, the original nine mission setups and simulations plus all eleven strategic objectives, Earth navigation, objective success/failure, merchant routes, storm warnings, treasure collection/banking, instant repair, bonus reward idempotency, persisted upgrades, held fire, pointer isolation and touch-gesture guards. Browser checks cover the phone layout, title, gameplay and upgrade flow. Local QA fixtures are not deployed.
 
 Puzzle checks cover pause/cancel, invalid pours, rope crossings, undo, complete solutions, save/reload persistence, navigable unlocked routes, coastal clearance, and browser interaction using drag and tap controls.
